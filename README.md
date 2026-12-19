@@ -8,6 +8,9 @@
 
 #### Java와 JavaScript를 기반으로 한 풀스택 웹 개발자 및 강사입니다.
 
+<a href="https://aice.study/"><img src="./aice.svg" width="96" alt="AICE 공식 홈페이지"></a><br>
+<strong>AICE Generative 2급</strong> · 2026.12.19 취득
+
 AI 기반 프롬프트 엔지니어링을 활용하여 차세대 웹 개발 분야에서 전문성을 확장하고 있습니다.
 
 [소프트웨어 엔지니어] 카카오 엔터프라이즈에서 백엔드 API를 개발하며 업무 시스템의 근본적인 효율화를 고민했습니다.
