@@ -1,4 +1,4 @@
-<img align="right" width="74" alt="서정욱 프로필" src="https://github.com/user-attachments/assets/7386a2d4-8f61-4829-a075-0b493271b7a8">
+<img align="right" width="60" alt="서정욱 프로필" src="https://github.com/user-attachments/assets/7386a2d4-8f61-4829-a075-0b493271b7a8">
 
 # 서정욱
 
@@ -10,7 +10,7 @@
 
 ## 자격
 
-**AICE Generative 2급**　<a href="https://aice.study/"><img src="./aice.svg" width="68" alt="AICE 공식 홈페이지" align="absmiddle"></a><br>2026.12.19 취득 · KT · 한국경제신문
+**AICE Generative 2급**　<a href="https://aice.study/"><img src="./aice.svg?v=2" width="68" alt="AICE 공식 홈페이지" align="absmiddle"></a><br>2026.12.19 취득 · KT · 한국경제신문
 
 **정보처리기사** · 2021.11<br>**정보기기운용기능사** · 2010.05<br>한국산업인력공단
 
