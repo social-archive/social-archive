@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="716" viewBox="0 0 512 716" role="img" aria-labelledby="title desc">
+  <title id="title">정보처리기사 자격 요약</title>
+  <desc id="desc">서정욱, 2021년 11월 취득, 한국산업인력공단</desc>
+  <rect width="512" height="716" fill="#f4f7f9"/>
+  <path d="M0 0H512V16H0Z" fill="#006d69"/>
+  <g fill="#142f47" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+    <text x="38" y="80" fill="#006d69" font-size="25" font-weight="bold">자격 요약</text>
+    <path d="M38 112H474M38 541H474" stroke="#afc3cc" stroke-width="2"/>
+    <text x="38" y="237" font-size="61" font-weight="bold">정보처리기사</text>
+    <text x="38" y="290" font-size="25">Engineer Information Processing</text>
+    <text x="38" y="447" font-size="36" font-weight="bold">서정욱</text>
+    <text x="38" y="496" font-size="26" fill="#496075">Marvin Seo</text>
+    <text x="38" y="606" font-size="30" font-weight="bold">2021. 11.</text>
+    <text x="38" y="661" font-size="27">한국산업인력공단</text>
+  </g>
+</svg>

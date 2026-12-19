@@ -16,6 +16,8 @@
 
 ## 주요 강의
 
+**교보DTS 주관 · 2026.08 ~ 현재**<br>AI 기반 SI 웹 풀스택 개발 강사<br>실전 SI프로젝트 기반 JAVA 풀스택 양성과정
+
 **KB국민은행 · IT’s Your Life 주강사**<br>Java · Spring · Vue 풀스택 개발
 
 **구름 · 핀테크 인턴십과 딥다이브**<br>Spring · Next.js · React 풀스택 개발
@@ -45,23 +47,32 @@
 
 <img alt="모바일 앱·게임 개발사의 랜딩 페이지" width="48%" src="https://github.com/user-attachments/assets/c50c0e4c-8ba4-4eb3-b4ca-dea52ebe4d4d" /> <img alt="카카오톡 챗봇의 대화 예시" width="48%" src="https://github.com/user-attachments/assets/0b14f86c-fe17-4a1c-8bfa-fdbe19895967" />
 
-<details>
-<summary>자격 및 수료 자료 펼쳐 보기</summary>
+## 자격 및 수료 자료
 
-<p>
-<img src="https://i.imgur.com/tUFBdLD.png" alt="자격·수료 자료 1" width="32%"/>
-<img src="https://i.imgur.com/2sVm29e.jpg" alt="자격·수료 자료 2" width="32%"/>
-<img src="https://i.imgur.com/bD3axUC.jpg" alt="자격·수료 자료 3" width="32%"/>
-<img src="https://i.imgur.com/L4cvkri.jpg" alt="자격·수료 자료 4" width="32%"/>
-<img src="https://i.imgur.com/kCOPJG6.png" alt="자격·수료 자료 5" width="32%"/>
-<img src="https://i.imgur.com/GRRAKZO.png" alt="자격·수료 자료 6" width="32%"/>
-<img src="https://i.imgur.com/gVqsAZQ.png" alt="자격·수료 자료 7" width="32%"/>
-<img src="https://i.imgur.com/DpZWqG5.jpg" alt="자격·수료 자료 8" width="32%"/>
-<img src="https://github.com/afashs/afashs/assets/56165665/cf67f572-790c-4b27-9361-d200d9e73602" alt="자격·수료 자료 9" width="32%"/>
-<img src="https://github.com/afashs/afashs/assets/56165665/6576ad00-56a0-47c5-9a90-85baf11e8a37" alt="자격·수료 자료 10" width="32%"/>
-<img src="https://github.com/afashs/afashs/assets/56165665/9d22a0d0-548c-4c3d-b4d4-a7496bdc1813" alt="자격·수료 자료 11" width="32%"/>
-<img src="https://github.com/afashs/afashs/assets/56165665/5081ce37-2abc-4638-b315-f24d06fb3714" alt="자격·수료 자료 12" width="32%"/>
-<img src="https://github.com/user-attachments/assets/8c18b927-e48c-4522-a00b-be4eb3500d7a" alt="자격·수료 자료 13" width="32%"/>
-<img src="https://github.com/user-attachments/assets/f29da4fc-af3a-4446-a20f-5b85a69c6f27" alt="자격·수료 자료 14" width="32%"/>
+### 위촉장 · 자격 · 수료증
+
+<p align="center">
+<img width="32.8%" alt="포항테크노파크 AI 전문강사 위촉" src="https://github.com/user-attachments/assets/8c18b927-e48c-4522-a00b-be4eb3500d7a"> <img width="31.3%" alt="정보처리기사 자격 요약 · 2021년 11월 취득" src="./engineer.svg"> <img width="30.9%" alt="코드스테이츠 소프트웨어 엔지니어링" src="https://i.imgur.com/2sVm29e.jpg">
 </p>
-</details>
+
+### Google Cloud 실습 배지
+
+<p align="center">
+<img width="32.8%" alt="Google Cloud Essentials" src="https://i.imgur.com/kCOPJG6.png"> <img width="32.8%" alt="클라우드 인프라 기초 실습" src="https://i.imgur.com/GRRAKZO.png"> <img width="29.4%" alt="클라우드 환경 구성" src="https://i.imgur.com/gVqsAZQ.png">
+</p>
+
+### 클라우드 · AI · 웹 개발
+
+<p align="center">
+<img width="30.9%" alt="Google Cloud 핵심 인프라" src="https://i.imgur.com/bD3axUC.jpg"> <img width="32.1%" alt="머신러닝과 AI 추천 시스템" src="https://i.imgur.com/DpZWqG5.jpg"> <img width="32.1%" alt="React와 Redux" src="https://i.imgur.com/L4cvkri.jpg">
+</p>
+
+### W3Schools 수료증
+
+<p align="center">
+<img width="29.4%" alt="Bootstrap 5" src="https://github.com/afashs/afashs/assets/56165665/cf67f572-790c-4b27-9361-d200d9e73602"> <img width="32.8%" alt="Vue" src="https://github.com/afashs/afashs/assets/56165665/6576ad00-56a0-47c5-9a90-85baf11e8a37"> <img width="32.8%" alt="Java" src="https://github.com/afashs/afashs/assets/56165665/9d22a0d0-548c-4c3d-b4d4-a7496bdc1813">
+</p>
+
+<p align="center">
+<img width="43.1%" alt="MySQL" src="https://github.com/afashs/afashs/assets/56165665/5081ce37-2abc-4638-b315-f24d06fb3714"> <img width="53.9%" alt="Python" src="https://github.com/user-attachments/assets/f29da4fc-af3a-4446-a20f-5b85a69c6f27">
+</p>
