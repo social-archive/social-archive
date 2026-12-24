@@ -10,7 +10,7 @@
 
 ## 자격
 
-**AICE Generative 2급**　<a href="https://aice.study/"><img src="./aice.svg?v=2" width="68" alt="AICE 공식 홈페이지" align="absmiddle"></a><br>2026.12.19 취득 · KT · 한국경제신문
+**[AICE Generative 2급](./aice-generative-2.png "자격증 보기")**　<a href="https://aice.study/"><img src="./aice.svg?v=2" width="68" alt="AICE 공식 홈페이지" align="absmiddle"></a><br>2026.12 취득 · KT · 한국경제신문
 
 **정보처리기사** · 2021.11<br>**정보기기운용기능사** · 2010.05<br>한국산업인력공단
 
@@ -50,6 +50,10 @@
 ## 자격 및 수료 자료
 
 ### 위촉장 · 자격 · 수료증
+
+<p align="center">
+<a href="./aice-generative-2.png"><img width="540" alt="AICE Generative 2급 자격증 · 2026년 12월 5일 발급 (자격번호 가림)" src="./aice-generative-2.png"></a>
+</p>
 
 <p align="center">
 <img width="32.8%" alt="포항테크노파크 AI 전문강사 위촉" src="https://github.com/user-attachments/assets/8c18b927-e48c-4522-a00b-be4eb3500d7a"> <img width="31.3%" alt="정보처리기사 자격 요약 · 2021년 11월 취득" src="./engineer.svg"> <img width="30.9%" alt="코드스테이츠 소프트웨어 엔지니어링" src="https://i.imgur.com/2sVm29e.jpg">
