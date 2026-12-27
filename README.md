@@ -4,7 +4,7 @@
 
 **풀스택 개발자 · 생성형 AI 강사**<br>Marvin Seo
 
-카카오워크 백엔드 API를 개발했습니다. 지금은 Java와 JavaScript 기반 웹 개발과 생성형 AI 활용법을 가르칩니다.
+카카오엔터프라이즈에서 백엔드 API를 개발했습니다. 지금은 Java와 JavaScript 기반 웹 개발과 생성형 AI 활용법을 가르칩니다.
 
 **인프런**　[프롬프트 100가지](https://inf.run/ftkqr "100가지 프롬프트로 배우는 AI 활용법: 입문편") · [HTML 입문](https://inf.run/gpwFf "이야기로 배우는 HTML")
 
